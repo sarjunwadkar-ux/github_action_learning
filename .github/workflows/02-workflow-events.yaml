@@ -7,6 +7,7 @@ jobs:
       - name: Show the trigger
         run: |
           echo "This workflow was triggered by a push event."
+          echo "event name: ${{ github.event_name }}"
           echo "Repository: ${{ github.repository }}"
           echo "Branch: ${{ github.ref }}"
           echo "Commit SHA: ${{ github.sha }}"
