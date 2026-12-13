@@ -1,5 +1,11 @@
 name: 02 - worlfow events
-on: push
+on: 
+  push:
+  pull_request:
+  schedule:
+    - cron: '*/5 * * * *' # Runs every day at midnight UTC
+  workflow_dispatch:
+
 jobs:
   echo:
     runs-on: ubuntu-latest
